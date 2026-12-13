@@ -62,15 +62,24 @@ export function QuizFunnel() {
             Pesquisadores foram até um vilarejo remoto na China e encontraram hábitos surpreendentes que chamaram a atenção da comunidade científica
           </p>
 
-          {/* Byline */}
-          <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-xs sm:text-sm text-stone-500 pb-8 mb-8 border-b border-[#EAE5D9]">
-            <span className="font-semibold text-stone-700">Redação Saúde & Bem-Estar</span>
-            <span>•</span>
-            <span>29 de maio de 2026</span>
-            <span>•</span>
-            <span className="flex items-center gap-1">
-              <Clock className="w-3.5 h-3.5" /> Leitura: ~5 min
-            </span>
+          {/* Byline & Editorial Authorship */}
+          <div className="pb-6 mb-8 border-b border-[#EAE5D9]">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-4 text-xs sm:text-sm text-stone-500 mb-3">
+              <span className="font-semibold text-stone-800">
+                Organizado por: Equipe Editorial Protocolo de Bama
+              </span>
+              <span>•</span>
+              <span>Projeto Autoral & Curadoria de Estudos</span>
+              <span>•</span>
+              <span>29 de maio de 2026</span>
+              <span>•</span>
+              <span className="flex items-center gap-1">
+                <Clock className="w-3.5 h-3.5" /> Leitura: ~5 min
+              </span>
+            </div>
+            <p className="text-xs sm:text-sm text-[#6E675D] leading-relaxed m-0">
+              <strong>Nota editorial e metodológica:</strong> Este material educativo foi compilado e adaptado de forma prática a partir de estudos observacionais sobre longevidade populacional, literatura nutricional sobre fitoestrógenos naturais e protocolos de respiração diafragmática aplicados ao cotidiano de mulheres brasileiras na perimenopausa e menopausa.
+            </p>
           </div>
 
           {/* Cover Image */}
@@ -284,7 +293,7 @@ export function QuizFunnel() {
                     <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
                       <strong className="block text-white text-sm font-semibold mb-0.5">O Método de Bama Passo a Passo</strong>
-                      <span className="text-stone-400 text-xs leading-relaxed">Guia digital completo em PDF para ler no celular, tablet ou computador.</span>
+                      <span className="text-stone-400 text-xs leading-relaxed">Guia digital completo em PDF de 36 páginas para ler no celular, tablet ou computador.</span>
                     </div>
                   </div>
 
@@ -375,6 +384,63 @@ export function QuizFunnel() {
                 </span>
               </div>
             </div>
+
+            {/* Plain-text Open FAQ Section */}
+            <section aria-labelledby="faq-heading" className="my-14 pt-10 border-t border-[#EAE5D9]">
+              <h2 id="faq-heading" className="text-2xl sm:text-3xl font-serif font-black text-[#1E1E1E] mb-3">
+                Perguntas Frequentes (FAQ)
+              </h2>
+              <p className="text-base text-[#5A554E] mb-8">
+                Resumo direto sobre o Protocolo de Bama, formato de entrega, investimento e garantia.
+              </p>
+
+              <div className="space-y-5">
+                <div className="bg-white border border-[#EAE5D9] rounded-xl p-5 sm:p-6 shadow-xs">
+                  <h3 className="text-lg font-serif font-bold text-[#1E1E1E] mb-2">
+                    O que é e como funciona o Protocolo de Bama?
+                  </h3>
+                  <p className="text-base text-[#4A453F] leading-relaxed mb-0">
+                    O Protocolo de Bama é um guia digital educativo em PDF de 36 páginas que reúne e adapta para a rotina brasileira hábitos de alimentação rica em fitoestrógenos naturais, técnicas de respiração diafragmática e rotinas de desaceleração inspirados em estudos sobre a longevidade das mulheres de Bama, na China.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#EAE5D9] rounded-xl p-5 sm:p-6 shadow-xs">
+                  <h3 className="text-lg font-serif font-bold text-[#1E1E1E] mb-2">
+                    O que está incluído ao adquirir o material?
+                  </h3>
+                  <p className="text-base text-[#4A453F] leading-relaxed mb-0">
+                    Ao adquirir o guia, você recebe acesso imediato ao E-book digital em PDF de 36 páginas (O Método de Bama Passo a Passo), o Plano de Equilíbrio de 14 Dias, o Ritual Noturno Anti-Cortisol e a Planilha de Acompanhamento de Humor e Energia.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#EAE5D9] rounded-xl p-5 sm:p-6 shadow-xs">
+                  <h3 className="text-lg font-serif font-bold text-[#1E1E1E] mb-2">
+                    Qual é o valor e como funciona o pagamento?
+                  </h3>
+                  <p className="text-base text-[#4A453F] leading-relaxed mb-0">
+                    O acesso completo custa R$ 37,90 em pagamento único, sem mensalidades. Após a confirmação pela plataforma Hotmart, o material é liberado imediatamente por e-mail para leitura no celular, tablet ou computador.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#EAE5D9] rounded-xl p-5 sm:p-6 shadow-xs">
+                  <h3 className="text-lg font-serif font-bold text-[#1E1E1E] mb-2">
+                    Como funciona a garantia de 7 dias?
+                  </h3>
+                  <p className="text-base text-[#4A453F] leading-relaxed mb-0">
+                    O Protocolo de Bama oferece garantia incondicional de 7 dias. Se você aplicar os hábitos e sentir que o material não fez diferença no seu bem-estar e disposição, basta solicitar o reembolso dentro desse prazo para receber 100% do valor pago.
+                  </p>
+                </div>
+
+                <div className="bg-white border border-[#EAE5D9] rounded-xl p-5 sm:p-6 shadow-xs">
+                  <h3 className="text-lg font-serif font-bold text-[#1E1E1E] mb-2">
+                    O material substitui acompanhamento ou tratamento médico?
+                  </h3>
+                  <p className="text-base text-[#4A453F] leading-relaxed mb-0">
+                    Não. O Protocolo de Bama é um projeto autoral com curadoria editorial de caráter estritamente informativo e educativo. As orientações não substituem diagnóstico, orientação ou tratamento médico profissional.
+                  </p>
+                </div>
+              </div>
+            </section>
           </div>
         </motion.article>
       </main>
